@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>Application Submitted</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Application Submitted</h2>
+
+<p id="appID"></p>
+
+<a href="status.html">Check Application Status</a>
+
+</div>
+
+<script>
+
+let id = localStorage.getItem("loanID");
+
+document.getElementById("appID").innerText =
+"Application ID: " + id;
+
+</script>
+
+</body>
+</html>
